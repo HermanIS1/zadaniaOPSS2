@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+
+  font-family: Arial, sans-serif;
+}
+
+#container {
+  background-color: #1e1e1e;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+}
+
+#pressedKeys {
+  color: white;
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+  margin-bottom: 20px;
+}
+
+#keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+.key {
+  width: 55px;
+  height: 55px;
+
+  border: 2px solid #555;
+
+  background-color: #2b2b2b;
+
+  color: white;
+
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  user-select: none;
+
+  font-size: 14px;
+
+  transition: 0.15s;
+}
+
+.pressed {
+  background-color: #22c55e;
+  border-color: #22c55e;
+  color: white;
+}
+
+.used {
+  background-color: #4f7a55;
+  border-color: #4f7a55;
+}
+
+#F1,
+#F2,
+#F3,
+#F4,
+#F5,
+#F6,
+#F7,
+#F8,
+#F9,
+#F10,
+#F11,
+#F12 {
+  width: 45px;
+}
+
+#BACKSPACE {
+  width: 110px;
+}
+
+#TAB {
+  width: 80px;
+}
+
+#CAPS {
+  width: 95px;
+}
+
+#ENTER {
+  width: 110px;
+}
+
+#SHIFT {
+  width: 120px;
+}
+
+#RSHIFT {
+  width: 120px;
+}
+
+#SPACE {
+  width: 280px;
+}
+
+#HOME,
+#END,
+#PGUP,
+#PGDN,
+#DEL {
+  width: 70px;
+}
+
+#CTRL,
+#RCTRL,
+#ALT,
+#RALT,
+#WIN,
+#FN,
+#MENU {
+  width: 65px;
+}
+
+.arrowRowTop {
+  margin-left: 60px;
+}
+
+.arrowRowBottom {
+  margin-left: 0;
+}
+
+.arrowRowTop .key,
+.arrowRowBottom .key {
+  width: 55px;
+  height: 55px;
+  font-size: 24px;
+}
